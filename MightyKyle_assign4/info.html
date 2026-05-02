@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Mighty Assign4</title>
+  <!-- Kyle Mighty, 5/2/26 -->
+  <link rel="stylesheet" href="amuse_styles.css">
+</head>
+
+<body>
+  <div id="wrapper">
+
+    <header>
+      <img src="Images/logo.png" width="200" alt="Park Logo">
+      <h1>Georgia Southern Studios</h1>
+    </header>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rides.html">Rides</a>
+      <a href="info.html">Info</a>
+      <a href="order.html">Order</a>
+      <a href="upcoming-events.html">Upcoming Events</a>
+      <a href="related-events.html">Related Events</a>
+    </nav>
+
+    <main>
+      <h2>Park Information</h2>
+      <p>Use the table below to plan your visit. It includes important information about park hours, ticket prices, and popular areas for guests.</p>
+
+      <h2>Click a Ride Name</h2>
+      <p>Click one of the ride names below to see the ride ID in an alert.</p>
+
+      <ul class="square-list">
+        <li onclick="rideInfo('Peach State Plunge')">Peach State Plunge</li>
+        <li onclick="rideInfo('Southern SkyWheel')">Southern SkyWheel</li>
+        <li onclick="rideInfo('Savannah Swing Carousel')">Savannah Swing Carousel</li>
+        <li onclick="rideInfo('Southern Splash River')">Southern Splash River</li>
+        <li onclick="rideInfo('Dash Car Racers')">Dash Car Racers</li>
+      </ul>
+
+      <table>
+        <caption>Guest Guide for 2026 Season</caption>
+        <tr>
+          <th>Category</th>
+          <th>Weekday</th>
+          <th>Weekend</th>
+          <th>Notes</th>
+        </tr>
+
+        <tr>
+          <td>General Admission</td>
+          <td>$45</td>
+          <td>$55</td>
+          <td>Includes access to all standard rides</td>
+        </tr>
+
+        <tr>
+          <td>Kids Ticket</td>
+          <td>$28</td>
+          <td>$35</td>
+          <td>For ages 4 through 10</td>
+        </tr>
+
+        <tr>
+          <td>Park Hours</td>
+          <td>10:00 AM to 8:00 PM</td>
+          <td>10:00 AM to 10:00 PM</td>
+          <td>Extended hours during special events</td>
+        </tr>
+
+        <tr>
+          <td>Water Attractions</td>
+          <td>Open at Noon</td>
+          <td>Open at 11:00 AM</td>
+          <td>Weather may affect operation times</td>
+        </tr>
+      </table>
+    </main>
+
+    <footer>
+      <p>Copyright &copy; 2026 Georgia Southern Studios - <a href="mailto:km44736@georgiasouthern.edu">km44736@georgiasouthern.edu</a></p>
+    </footer>
+  </div>
+
+  <script src="amuse_script.js"></script>
+</body>
+</html>
